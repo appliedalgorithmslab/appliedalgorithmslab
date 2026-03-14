@@ -1,16 +1,25 @@
-## Hi there 👋
+# Applied Algorithms Lab
 
-<!--
-**appliedalgorithmslab/appliedalgorithmslab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineering and quantitative modeling experiments.
 
-Here are some ideas to get you started:
+This GitHub contains demonstration implementations focused on:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• machine learning benchmarking and evaluation  
+• debugging ML models and training failures  
+• distributed machine learning workflows  
+• scientific computing pipelines  
+
+## Technical Stack
+
+Python  
+PyTorch  
+TensorFlow  
+Scikit-learn  
+Dask  
+NumPy / Pandas  
+
+## Notes
+
+Repositories here contain demonstration implementations designed to illustrate machine learning engineering patterns.
+
+Production systems and proprietary algorithms are not included.
