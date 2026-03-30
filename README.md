@@ -1,25 +1,18 @@
 # Applied Algorithms Lab
 
-Machine learning engineering and quantitative modeling experiments.
+Python backend engineering and data systems projects focused on:
 
-This GitHub contains demonstration implementations focused on:
-
-• machine learning benchmarking and evaluation  
-• debugging ML models and training failures  
-• distributed machine learning workflows  
-• scientific computing pipelines  
+REST APIs over structured data
+database-driven applications
+scalable Python services
+distributed data processing
+full-stack data platforms
 
 ## Technical Stack
-
-Python  
-PyTorch  
-TensorFlow  
-Scikit-learn  
-Dask  
-NumPy / Pandas  
+Python, SQL, Django, FastAPI, SQLAlchemy, PostgreSQL, Dask, AWS, React
 
 ## Notes
 
-Repositories here contain demonstration implementations designed to illustrate machine learning engineering patterns.
+Repositories here contain demonstration implementations of backend systems, data-access layers, and scalable Python workflows. Proprietary production systems and client-specific algorithms are not included.
 
 Production systems and proprietary algorithms are not included.
