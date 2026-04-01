@@ -2,17 +2,20 @@
 
 Python backend engineering and data systems projects focused on:
 
-REST APIs over structured data
-database-driven applications
-scalable Python services
-distributed data processing
-full-stack data platforms
+- REST APIs over structured data
+- database-driven applications
+- scalable Python services
+- full-stack web platforms (React + backend APIs)
+- distributed data processing
 
-## Technical Stack
-Python, SQL, Django, FastAPI, SQLAlchemy, PostgreSQL, Dask, AWS, React
+## Technical stack
+
+Python, SQL, Django, FastAPI, SQLAlchemy, PostgreSQL, Dask, AWS, React, JavaScript, HTML/CSS
+
+## Focus
+
+The repositories here emphasize clean backend architecture, structured data access, scalable processing workflows, and full-stack application development.
 
 ## Notes
 
-Repositories here contain demonstration implementations of backend systems, data-access layers, and scalable Python workflows. Proprietary production systems and client-specific algorithms are not included.
-
-Production systems and proprietary algorithms are not included.
+These repositories contain demonstration implementations and non-proprietary examples. Proprietary production systems and client-specific algorithms are not included.
